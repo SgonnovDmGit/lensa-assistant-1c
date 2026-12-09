@@ -41,4 +41,6 @@ docs/codex/
 docs/InOutBox/
 docs/superpowers/
 docs/sdh_skills/
+docs/sdh_skills/*.approved
+docs/sdh_skills/*.conflict
 # --- solo-dev-hub:end ---
